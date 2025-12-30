@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>浩讯亿通快捷导航</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 背景容器 -->
+  <div class="bg-container"></div>
+
+  <!-- 网站logo - 独立元素 -->
+  <img src="images/logo/logo.png" alt="网站logo" class="website-logo">
+
+  <!-- 搜索栏 -->
+  <div class="search-bar">
+    <img src="images/icons/百度.png" alt="百度图标" class="search-icon">
+    <select class="search-engine-selector">
+      <option value="baidu">百度</option>
+      <option value="sogou">搜狗</option>
+      <option value="360">360搜索</option>
+    </select>
+    <input type="text" placeholder="请输入内容...">
+    <img src="images/icons/搜索.png" alt="搜索按钮" class="search-btn">
+    <!-- 搜索历史下拉菜单 -->
+    <div class="search-history">
+      <ul class="search-history-list"></ul>
+      <div class="clear-history">清除历史记录</div>
+    </div>
+  </div>
+
+  <!-- 桌面图标区域 -->
+  <div class="desktop-icons">
+    <!-- 图标1：春节倒计时 -->
+    <div class="icon-item">
+      <div class="icon-card countdown weather-card">
+        <div class="weather-info">
+          <p class="current-temp">2°</p>
+          <p class="weather-condition">晴</p>
+          <p class="temp-range">6°/-2°</p>
+          <p class="location">莱山区</p>
+        </div>
+        <div class="weather-icon-container">
+          <img src="images/icons/太阳.png" alt="天气图标" class="weather-icon sun-icon">
+          <img src="images/icons/月亮.png" alt="天气图标" class="weather-icon moon-icon">
+        </div>
+      </div>
+      <p class="icon-name">天气</p>
+    </div>
+
+    <!-- 图标2：Chat AI -->
+    <div class="icon-item" data-url="https://chat.openai.com">
+      <div class="icon-card app">
+        <img src="images/icons/OpenAiLogo.png" alt="OpenAI图标" class="app-icon">
+        <p class="app-name">open AI</p>
+        <p class="app-desc">AI网站</p>
+      </div>
+      <p class="icon-name">ChatGPT</p>
+    </div>
+
+    <!-- 日历图标 -->
+    <div class="icon-item">
+      <div class="icon-card calendar-card">
+        <div class="calendar-header">
+          <span class="calendar-year-month">2025年12月</span>
+        </div>
+        <div class="calendar-date">29</div>
+        <div class="calendar-week-lunar">周一 冬月初十</div>
+      </div>
+      <p class="icon-name">日历</p>
+    </div>
+
+    <!-- 示例：豆包图标 -->
+    <div class="icon-item" data-url="https://www.doubao.com">
+      <div class="icon-card app">
+        <img src="images/icons/豆包.png" alt="豆包图标" class="app-icon">
+        <p class="app-name">豆包</p>
+        <p class="app-desc">AI网站</p>
+      </div>
+      <p class="icon-name">豆包</p>
+    </div>
+    
+    <!-- 示例：淘宝图标 -->
+    <div class="icon-item" data-url="https://www.taobao.com">
+      <div class="icon-card app">
+        <img src="images/icons/淘宝.png" alt="淘宝图标" class="app-icon">
+        <p class="app-name">淘宝</p>
+        <p class="app-desc">购物网站</p>
+      </div>
+      <p class="icon-name">淘宝</p>
+    </div>
+
+    <!-- 示例：京东图标 -->
+    <div class="icon-item" data-url="https://www.jd.com">
+      <div class="icon-card app">
+        <img src="images/icons/京东.png" alt="京东图标" class="app-icon">
+        <p class="app-name">京东</p>
+        <p class="app-desc">购物网站</p>
+      </div>
+      <p class="icon-name">京东</p>
+    </div>
+
+    <!-- 示例：搞定设计图标 -->
+    <div class="icon-item" data-url="https://www.duxiu.com">
+      <div class="icon-card app">
+        <img src="images/icons/搞定设计.png" alt="搞定设计图标" class="app-icon">
+        <p class="app-name">搞定设计</p>
+        <p class="app-desc">设计网站</p>
+      </div>
+      <p class="icon-name">搞定设计</p>
+    </div>
+
+    <!-- 示例：拼多多图标 -->
+    <div class="icon-item" data-url="https://www.pinduoduo.com">
+      <div class="icon-card app">
+        <img src="images/icons/拼多多.png" alt="拼多多图标" class="app-icon">
+        <p class="app-name">拼多多</p>
+        <p class="app-desc">购物网站</p>
+      </div>
+      <p class="icon-name">拼多多</p>
+    </div>
+
+    <!-- 示例：抖音图标 -->
+    <div class="icon-item" data-url="https://www.douyin.com">
+      <div class="icon-card app">
+        <img src="images/icons/抖音.png" alt="抖音图标" class="app-icon">
+        <p class="app-name">抖音</p>
+        <p class="app-desc">短视频平台</p>
+      </div>
+      <p class="icon-name">抖音</p>
+    </div>
+
+    <!-- 示例：千牛图标 -->
+    <div class="icon-item" data-url="https://work.taobao.com/">
+      <div class="icon-card app">
+        <img src="images/icons/千牛.png" alt="千牛图标" class="app-icon">
+        <p class="app-name">千牛</p>
+        <p class="app-desc">淘宝商家后台</p>
+      </div>
+      <p class="icon-name">千牛</p>
+    </div>
+
+    <!-- 示例：东方财富网图标 -->
+    <div class="icon-item" data-url="https://www.eastmoney.com">
+      <div class="icon-card app">
+        <img src="images/icons/东方财富网.png" alt="东方财富网图标" class="app-icon">
+        <p class="app-name">东方财富网</p>
+        <p class="app-desc">股票网站</p>
+      </div>
+      <p class="icon-name">东方财富网</p>
+    </div>
+
+    <!-- 示例：今日头条图标 -->
+    <div class="icon-item" data-url="https://www.toutiao.com">
+      <div class="icon-card app">
+        <img src="images/icons/今日头条.png" alt="今日头条图标" class="app-icon">
+        <p class="app-name">今日头条</p>
+        <p class="app-desc">新闻网站</p>
+      </div>
+      <p class="icon-name">今日头条</p>
+    </div>
+
+    <!-- 示例：bilibili图标 -->
+    <div class="icon-item" data-url="https://www.bilibili.com">
+      <div class="icon-card app">
+        <img src="images/icons/bilibili.png" alt="bilibili图标" class="app-icon">
+        <p class="app-name">bilibili</p>
+        <p class="app-desc">视频网站</p>
+      </div>
+      <p class="icon-name">bilibili</p>
+    </div>
+
+    <!-- 示例：闲鱼图标 -->
+    <div class="icon-item" data-url="https://www.goofish.com/">
+      <div class="icon-card app">
+        <img src="images/icons/闲鱼.png" alt="闲鱼图标" class="app-icon">
+        <p class="app-name">闲鱼</p>
+        <p class="app-desc">交易平台</p>
+      </div>
+      <p class="icon-name">闲鱼</p>
+    </div>
+
+    <!-- 示例：抖音小店图标 -->
+    <div class="icon-item" data-url="https://fxg.jinritemai.com/login/common?channel=zhaoshang">
+      <div class="icon-card app">
+        <img src="images/icons/抖音小店.png" alt="抖音小店图标" class="app-icon">
+        <p class="app-name">抖音小店</p>
+        <p class="app-desc">抖音商家后台</p>
+      </div>
+      <p class="icon-name">抖音小店</p>
+    </div>
+
+    <!-- 添加桌面图标按钮 -->
+    <div class="icon-item add-desktop-item">
+      <div class="icon-card add">
+        <div class="add-icon">+</div>
+      </div>
+      <p class="icon-name">添加图标</p>
+    </div>
+  </div>
+
+  <!-- 仿Mac底部Dock栏 -->
+  <div class="mac-dock">
+    <!-- Dock栏图标1：访达 -->
+    <div class="dock-item" data-url="https://www.baidu.com">
+      <div class="dock-tooltip">百度</div>
+      <img src="images/icons/百度.png" alt="百度图标" class="dock-icon">
+    </div>
+    <!-- Dock栏图标2：京东 -->
+    <div class="dock-item" data-url="https://www.jd.com">
+      <div class="dock-tooltip">京东</div>
+      <img src="images/icons/京东.png" alt="京东图标" class="dock-icon">
+    </div>
+    <!-- Dock栏图标3：抖音 -->
+    <div class="dock-item" data-url="https://www.douyin.com">
+      <div class="dock-tooltip">抖音</div>
+      <img src="images/icons/抖音.png" alt="抖音图标" class="dock-icon">
+    </div>
+    <!-- Dock栏图标4：千牛 -->
+    <div class="dock-item" data-url="https://work.taobao.com/">
+      <div class="dock-tooltip">千牛</div>
+      <img src="images/icons/千牛.png" alt="千牛图标" class="dock-icon">
+    </div>
+    <!-- Dock栏图标5：快手 -->
+    <div class="dock-item" data-url="https://www.kuaishou.com">
+      <div class="dock-tooltip">快手</div>
+      <img src="images/icons/快手.png" alt="快手图标" class="dock-icon">
+    </div>
+        <!-- Dock栏图标5：拼多多 -->
+    <div class="dock-item" data-url="https://mms.pinduoduo.com/login/?redirectUrl=https%3A%2F%2Fmms.pinduoduo.com%2F">
+      <div class="dock-tooltip">拼多多商家版</div>
+      <img src="images/icons/拼多多.png" alt="拼多多图标" class="dock-icon">
+    </div>
+    <!-- 添加按钮 -->
+    <div class="dock-item add-dock-item">
+      <div class="dock-tooltip">添加网站</div>
+      <div class="dock-icon add-icon">+</div>
+    </div>
+    <!-- 垃圾桶图标 -->
+    <div class="dock-item trash-item">
+      <div class="dock-tooltip">删除图标</div>
+      <img src="images/icons/删除.png" alt="垃圾桶图标" class="dock-icon trash-icon">
+    </div>
+  </div>
+
+  <!-- 添加网站弹窗 -->
+  <div class="add-site-modal">
+    <div class="add-site-content">
+      <h3>添加网站快捷方式</h3>
+      <div class="form-group">
+        <label for="site-name">网站名称</label>
+        <input type="text" id="site-name" placeholder="请输入网站名称">
+      </div>
+      <div class="form-group">
+        <label for="site-url">网站地址</label>
+        <input type="text" id="site-url" placeholder="请输入网站地址（例如：https://www.example.com）">
+      </div>
+      <div class="form-group">
+        <label for="site-icon">网站图标</label>
+        <div class="icon-upload-container">
+          <div class="icon-preview" id="icon-preview">
+            <span class="preview-text">上传图标预览</span>
+          </div>
+          <div class="upload-controls">
+            <input type="file" id="site-icon-upload" accept="image/*" style="display: none;">
+            <button type="button" id="upload-btn" class="upload-btn">上传图标</button>
+            <button type="button" id="clear-icon-btn" class="clear-btn" style="display: none;">清除</button>
+          </div>
+        </div>
+        <small>支持JPG、PNG、ICO等图片格式，建议尺寸128x128像素</small>
+      </div>
+      <div class="modal-buttons">
+        <button class="cancel-btn">取消</button>
+        <button class="confirm-btn">确认添加</button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- 弹窗遮罩层 -->
+  <div class="modal-overlay"></div>
+
+  <!-- 背景设置按钮 -->
+  <div class="bg-settings-btn">
+    <img src="images/icons/设置.png" alt="设置" class="settings-icon">
+  </div>
+
+  <!-- 背景选择面板 -->
+  <div class="bg-selector-panel">
+    <div class="bg-selector-header">
+      <h3>选择背景</h3>
+      <button class="close-panel-btn">×</button>
+    </div>
+    
+    <div class="bg-selector-content">
+      <!-- 静态背景图片 -->
+      <div class="bg-category">
+        <h4>静态壁纸</h4>
+        <div class="bg-grid">
+          <div class="bg-item" data-bg="images/beijing.jpg" data-type="image">
+            <img src="images/beijing.jpg" alt="背景图片1" class="bg-thumbnail">
+          </div>
+          <div class="bg-item" data-bg="images/beijing2.jpg" data-type="image">
+            <img src="images/beijing2.jpg" alt="背景图片2" class="bg-thumbnail">
+          </div>
+          <div class="bg-item" data-bg="images/beijing3.jpg" data-type="image">
+            <img src="images/beijing3.jpg" alt="背景图片3" class="bg-thumbnail">
+          </div>
+          <div class="bg-item" data-bg="images/beijing4.webp" data-type="image">
+            <img src="images/beijing4.webp" alt="背景图片4" class="bg-thumbnail">
+          </div>
+          <div class="bg-item" data-bg="images/beijing5.jpg" data-type="image">
+            <img src="images/beijing5.jpg" alt="背景图片5" class="bg-thumbnail">
+          </div>
+          <div class="bg-item" data-bg="images/beijing6.jpg" data-type="image">
+            <img src="images/beijing6.jpg" alt="背景图片6" class="bg-thumbnail">
+          </div>
+        </div>
+      </div>
+      
+      <!-- 动态背景图片 -->
+      <div class="bg-category">
+        <h4>动态壁纸</h4>
+        <div class="bg-grid">
+          <div class="bg-item" data-bg="images/dongtaibeijing/beijing.mp4" data-type="video">
+            <div class="dynamic-bg-preview">
+              <span class="dynamic-label">视频背景1</span>
+            </div>
+          </div>
+          <div class="bg-item" data-bg="images/dongtaibeijing/beijing2.mp4" data-type="video">
+            <div class="dynamic-bg-preview">
+              <span class="dynamic-label">视频背景2</span>
+            </div>
+          </div>
+          <div class="bg-item" data-bg="images/dongtaibeijing/beijing3.mp4" data-type="video">
+            <div class="dynamic-bg-preview">
+              <span class="dynamic-label">视频背景3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- 鼠标皮肤设置部分 -->
+    <div class="mouse-skin-section">
+      <h4>鼠标皮肤</h4>
+      <div class="mouse-skin-container">
+        <div class="mouse-skin-item default" data-skin="default">
+          <div class="mouse-skin-preview default-preview">默认皮肤</div>
+        </div>
+        <div class="mouse-skin-item custom" data-skin="custom">
+          <div class="mouse-skin-preview custom-preview">
+            <img src="./images/shubiao/Normal_1_post_Oc3hs1836.gif" alt="自定义鼠标皮肤" class="mouse-skin-thumbnail">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 背景遮罩层 -->
+  <div class="bg-overlay"></div>
+  
+  <!-- 右键菜单 -->
+  <div class="context-menu" id="contextMenu">
+    <div class="context-menu-item delete-item" style="display: none;">删除</div>
+    <div class="context-menu-item">刷新</div>
+    <div class="context-menu-item">添加快捷方式</div>
+  </div>
+  
+  <script src="search.js"></script>
+  <script src="calendar.js"></script>
+  <script src="bg-manager.js"></script>
+  <script src="dock-manager.js"></script>
+  <script src="desktop-icons-manager.js"></script>
+  <script src="context-menu-manager.js"></script>
+  <script src="weather-card-manager.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "浩讯亿通快捷导航",
+  "version": "1.0.0",
+  "description": "设置默认首页和新建标签页为浩讯亿通快捷导航",
+  "icons": {
+    "16": "images/icons/百度.png",
+    "48": "images/icons/百度.png",
+    "128": "images/icons/百度.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "chrome_settings_overrides": {
+    "homepage": "newtab.html"
+  },
+  "permissions": [
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}
